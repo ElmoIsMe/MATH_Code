@@ -78,4 +78,5 @@ void RoundingOperation() {
     printf("The rounded up answer is %.0lf\n", ceil(result));
     //Round down all the time
     printf("The tranculated answer is: %.0lf\n", floor(result));
+    printf("Mr Allan is a fart head\n");
 }
